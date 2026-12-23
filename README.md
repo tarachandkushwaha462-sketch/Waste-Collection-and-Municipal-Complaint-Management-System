@@ -1,0 +1,2 @@
+# Waste-Collection-and-Municipal-Complaint-Management-System
+The Waste Collection and Municipal Complaint Management System is a C-based application that simplifies waste management and citizen services. It allows users to register complaints, track status, view collection schedules, while administrators manage complaints, update records, organize schedules, and generate reports for cleaner communities.
